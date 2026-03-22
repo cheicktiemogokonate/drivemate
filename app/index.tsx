@@ -1,15 +1,10 @@
-import { Text, View } from "react-native";
+// import { useAuthStore } from "@/src/features/auth/store";
+import { Redirect } from "expo-router";
 
 export default function Index() {
-  return (
-    <View
-      style={{
-        flex: 1,
-        justifyContent: "center",
-        alignItems: "center",
-      }}
-    >
-      <Text>Edit app/index.tsx to edit this screen.</Text>
-    </View>
-  );
+  // const { token, role } = useAuthStore();
+  // if (!token) return <Redirect href="/(auth)/welcome" />;
+  // if (role === "mentor") return <Redirect href="/(mentor)/agenda" />;
+  // return <Redirect href="/(conductor)" />;
+  return <Redirect href="/(auth)/index" />;
 }

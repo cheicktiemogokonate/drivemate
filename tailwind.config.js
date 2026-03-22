@@ -1,9 +1,22 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: [],
+  // NOTE: Update this to include the paths to all files that contain Nativewind classes.
+  content: [
+    "./App.tsx",
+    "./components/**/*.{js,jsx,ts,tsx}",
+    "./app/**/*.{js,jsx,ts,tsx}",
+  ],
+  presets: [require("nativewind/preset")],
   theme: {
-    extend: {},
+    extend: {
+      colors: {
+        text: "#130e01",
+        background: "#fffaeb",
+        primary: "#ff8400",
+        secondary: "#fff5d6",
+        accent: "#cf4307",
+      },
+    },
   },
   plugins: [],
-}
-
+};
